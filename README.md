@@ -14,7 +14,7 @@ A single 1024 by 1024 front page that sums up one day of world news: Saturday 5 
 - **15 numbered story cards** ordered by impact, each with a small flat illustration drawn in code, a headline, a short deck with at least two hard numbers, its named sources, and a certainty tag (CONFIRMED, OFFICIAL, REPORTED, CLAIM, ONGOING or FORECAST).
 - **21 one-line stories** under "Also on Saturday", continuing the numbering from 16 to 36: football results, an F1 pole position, a swimming world record, a military execution in Texas, a Bitcoin slide to $40,833, a rocket launch, and more.
 - **The day in numbers**: six headline statistics (123 drones, a death toll of 62 in Nigeria's Plateau State, 103k flooded tents, Bitcoin at $40k, 1.15M registered voters in Gambia, a 3:52.23 world record).
-- **Coverage counts**: 7 regions (Americas 11, Europe 10, Asia 4, Middle East 3, Africa 3, World 3, Oceania 2) and more than 10 beats, including war, politics, disaster, markets, business, defence, justice, climate, technology, space, energy and 11 different sports.
+- **Coverage counts**: 7 regions (Americas 11, Europe 8, Asia 5, Middle East 4, Africa 3, World 3, Oceania 2) and more than 10 beats, including war, politics, disaster, markets, business, defence, justice, climate, technology, space, energy and 11 different sports.
 - **A UTC timeline** with seven time stamps, and a **world map** whose numbered pins match the story cards.
 - **A DATE CHECK box** listing six big stories from 1 to 4 December that were deliberately left out, with their real dates. Results that only settled on Sunday 6 December (the Abu Dhabi Grand Prix, a college football final, a 50 m freestyle final) are written as forecasts, never as results.
 
@@ -22,7 +22,7 @@ A single 1024 by 1024 front page that sums up one day of world news: Saturday 5 
 
 The research came first: each story was checked against named outlets (Reuters, AP, F1.com, USGS, Spaceflight Now and others), and every number on the page traces back to at least one of them. Stories with two independent sources are tagged CONFIRMED; single-source and contested items say so. SOURCES.md lists the sources, key numbers and UTC times story by story, plus the excluded items.
 
-The picture itself was drawn entirely in code with Python and Pillow: no photographs, no stock art, no generated imagery. The layout is a fixed grid (masthead, statistics strip, region bar, timeline, cards, map, date check, footer) and the renderer measures every line of text before drawing it, refusing to output anything that overflows its box. Type is DejaVu Serif for headlines and DejaVu Sans for data. The finished PNG is 249,510 bytes and renders byte-identical every time.
+The picture itself was drawn entirely in code with Python and Pillow: no photographs, no stock art, no generated imagery. The layout is a fixed grid (masthead, statistics strip, region bar, timeline, cards, map, date check, footer) and the renderer measures every line of text before drawing it, refusing to output anything that overflows its box. Type is DejaVu Serif for headlines and DejaVu Sans for data. The finished PNG is 248,851 bytes and renders byte-identical every time.
 
 ## Running it
 

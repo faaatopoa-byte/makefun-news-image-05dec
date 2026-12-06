@@ -24,11 +24,13 @@ Defects found by the checks and fixed before delivery:
 
 ## Verification
 
-- Rendered twice from the same data: both outputs 249,510 bytes, sha256 `464b6beb99dc0abc043cc722d3dd19c8bb368a48fd5c9fa9a88ffe73ef9912c2`. Byte-identical.
+- Rendered twice from the same data: both outputs 248,851 bytes, sha256 `7bc1a41a08aa8eade261123dbaa0f35ed5bbe38d7bae78c0e6784a942fa19b0e`. Byte-identical.
 - Output is 1024 by 1024 PNG, under the 1 MiB limit.
 - Programmatic audit: zero ellipses, zero text overflows, zero overlaps, zero out-of-canvas runs (the renderer enforces all four and exited clean).
 - Visual checks on the final file: full page, enlarged crops of card 5 (Plateau) and card 15 (Falcon 9), and a 300 by 300 thumbnail. Date, top strip, card banners, statistics and lead headlines all read at thumbnail size.
-- Press time printed on the page (01:17 UTC) is the actual UTC time of the final render.
+- Press time printed on the page (01:22 UTC) is the actual UTC time of the final render.
+
+One correction round after the first push: the full Europe/Middle East/Africa and Asia/Oceania/World research reports arrived after the initial render, and three changes were folded in before submission. The Ukraine death toll was updated from 9 to at least 12 (Reuters' updated Saturday toll, with 59 injured per The Guardian). Two stronger same-day stories replaced the two weakest one-liners: the tanker strike off Fujairah (UKMTO via Reuters, OFFICIAL) and the Reko Diq mine attack in Pakistan (AP/CNN, toll 5 rising to 8 during Saturday, ONGOING). The Papua OUT line was corrected to the announced total of 64. Region counts moved to Europe 8, Asia 5, Middle East 4. The page was re-rendered, re-verified (exit 0, byte-identical twice, full-page visual recheck), and re-pushed.
 
 ## Entry program
 

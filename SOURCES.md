@@ -4,7 +4,7 @@ Every story below happened, or was first reported, on Saturday 5 December 2026. 
 
 ## The 15 story cards
 
-1. **Russia fires 123 drones at Ukraine**, Kyiv, war, overnight 4–5 Dec, reported ~08:00 UTC. Russia launched 123 drones and 25 cruise missiles; Ukraine said it downed all 25 cruise missiles and 92 drones. Four people were killed overnight, nine by Saturday afternoon, including four in Zaporizhzhia. Sources: Reuters (overnight toll), AP (Saturday afternoon toll). Tag: CONFIRMED.
+1. **Russia fires 123 drones at Ukraine**, Kyiv, war, overnight 4–5 Dec, reported ~08:00 UTC. Russia launched 123 drones and 25 cruise missiles; Ukraine said it downed all 25 cruise missiles and 92 drones. Four people were killed overnight; by Saturday afternoon the toll had risen to at least 12, with 59 injured. Sources: Reuters (overnight toll and updated Saturday toll), AP (Zaporizhzhia deaths), The Guardian (injured count). Tag: CONFIRMED.
 2. **China water-cannons Philippine ship**, South China Sea, security, Philippine statement 17:25 UTC. The China Coast Guard water-cannoned the BRP Teresa Magbanua twice; Manila counted 11 bow crossings in under two hours, the closest at 30 m, and said a Chinese research ship had spent 9 days in the Philippine exclusive economic zone. Beijing said it was guarding a survey. Both sides confirm the encounter, so the deck carries both claims. Sources: Reuters, Philippine Coast Guard statement. Tag: CONFIRMED.
 3. **Third rain wave floods Gaza tents**, Gaza, disaster, wave ended 07:00 UTC. The third rain wave flooded 11,130 more tents, affecting 3,816 families at 53 sites, bringing the total to about 103,000 tents and 220,000 people. Sources: Gaza Government Media Office figures carried by Gaza Herald, 5 Dec; Al Jazeera for the 1.4 million displaced context. Tag: OFFICIAL.
 4. **Gambia votes today**, Banjul, politics, polls 08:00–17:00 UTC. 1,146,474 registered voters, 1,773 polling stations, 7 candidates, voting by marble; results were due Sunday. Sources: Reuters, Independent Electoral Commission. Tag: ONGOING.
@@ -40,15 +40,15 @@ Every story below happened, or was first reported, on Saturday 5 December 2026. 
 31. Jair Bolsonaro, 71, discharged from hospital after 15 days (politics). Source: Reuters, ~23:00 UTC.
 32. Indian Oil approved ₹166.49 billion ($1.79 billion) of projects including 500,000 tonnes a year of green ammonia (energy). Source: Reuters, 13:19 UTC.
 33. Magnitude 6.1 earthquake on the southern East Pacific Rise at 05:49 UTC, depth 10 km (disaster). Sources: USGS, EMSC. Tag: OFFICIAL.
-34. More than 1,000 people marched in Rome for Palestinians (politics). Source: Al Jazeera.
-35. Tear gas and water cannon used in Vannes, France, with 650 officers deployed (politics). Source: BFMTV. Tag: REPORTED.
+34. A tanker was struck by an unidentified projectile 18 nautical miles east of Fujairah, UAE; the fire was put out, the crew of 33 Indian seafarers was safe, and there was no environmental damage (energy/security). Sources: Reuters, UKMTO warning via Reuters, Hindu BusinessLine. Tag: OFFICIAL.
+35. Militants attacked the Reko Diq mine camp in Balochistan, Pakistan; the toll rose from 5 to 8 during Saturday (including 1 Australian and 2 South African workers), about 950 people were rescued, 14 wounded, and roughly two dozen hostages were still held (security). Sources: AP, CNN. Tag: ONGOING.
 36. A US admiral said China tested an orbital weapon (Shiyan-33, about 500 km up, test in late October); the first US comment came on 5 December, so the headline attributes the claim. Source: Reuters. Tag: CLAIM.
 
 ## Left out on purpose (earlier days)
 
 These were big stories, but they belong to earlier days, so the page excludes them and lists them in its DATE CHECK box:
 
-- Papua death toll of 62 announced Friday 4 December; the violence happened on 1–2 December.
+- Papua unrest toll of 64 dead announced Friday 4 December; the violence happened on 1–2 December.
 - Abby Choi murder case: life sentences passed Friday 4 December in Hong Kong.
 - Italy's general strike that shut rail and roads: Friday 4 December.
 - WMO record El Niño warning: issued Thursday 3 December in Geneva.
