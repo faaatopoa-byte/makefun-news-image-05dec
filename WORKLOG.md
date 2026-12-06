@@ -24,13 +24,15 @@ Defects found by the checks and fixed before delivery:
 
 ## Verification
 
-- Rendered twice from the same data: both outputs 248,851 bytes, sha256 `7bc1a41a08aa8eade261123dbaa0f35ed5bbe38d7bae78c0e6784a942fa19b0e`. Byte-identical.
+- Rendered twice from the same data: both outputs 254,308 bytes, sha256 `0e9866c20701d8a890c4ebfc1742c5247c664840f610e336b278fe08ab65874b`. Byte-identical.
 - Output is 1024 by 1024 PNG, under the 1 MiB limit.
 - Programmatic audit: zero ellipses, zero text overflows, zero overlaps, zero out-of-canvas runs (the renderer enforces all four and exited clean).
 - Visual checks on the final file: full page, enlarged crops of card 5 (Plateau) and card 15 (Falcon 9), and a 300 by 300 thumbnail. Date, top strip, card banners, statistics and lead headlines all read at thumbnail size.
-- Press time printed on the page (01:22 UTC) is the actual UTC time of the final render.
+- Press time printed on the page (01:30 UTC) is the actual UTC time of the final render.
 
 One correction round after the first push: the full Europe/Middle East/Africa and Asia/Oceania/World research reports arrived after the initial render, and three changes were folded in before submission. The Ukraine death toll was updated from 9 to at least 12 (Reuters' updated Saturday toll, with 59 injured per The Guardian). Two stronger same-day stories replaced the two weakest one-liners: the tanker strike off Fujairah (UKMTO via Reuters, OFFICIAL) and the Reko Diq mine attack in Pakistan (AP/CNN, toll 5 rising to 8 during Saturday, ONGOING). The Papua OUT line was corrected to the announced total of 64. Region counts moved to Europe 8, Asia 5, Middle East 4. The page was re-rendered, re-verified (exit 0, byte-identical twice, full-page visual recheck), and re-pushed.
+
+A second correction round fixed a source-honesty defect found in review: several cards tagged CONFIRMED (defined on the page as at least two agreeing outlets) showed only one outlet name in their source line, and SOURCES.md omitted second sources that the research already held. The image source lines now name two outlets on every CONFIRMED card (Ukraine: Reuters and Ukrinform for the 92-drones-downed figure; Hasan: USA TODAY and AP; Bitcoin: Reuters and TradingView; Mercedes: Reuters and IG Metall; Pentagon: Reuters and Breaking Defense; Hezbollah: Reuters and Al Jazeera; Hadjar: F1.com and The Race; Marchand: Reuters and European Aquatics; London march: Guardian and PA), and the REPORTED Plateau card now shows BusinessDay and ThisDay, which both carried the same Berom count. SOURCES.md gained the matching second sources (Ukrinform/Defence-UA, AP, CryptoNews/TradingView and Coinglass, the IG Metall/Mercedes statement, Breaking Defense, Al Jazeera, European Aquatics, PA/AOL). No story, number or tag changed. The page was re-rendered (exit 0, 254,308 bytes, byte-identical twice, audit clean, visual recheck of the full page, cards 5 and 15, every changed source line and a 300 by 300 thumbnail) and re-pushed.
 
 ## Entry program
 
